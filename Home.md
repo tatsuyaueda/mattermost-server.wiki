@@ -17,8 +17,8 @@
 
 ### v5.1
 
-- [FreeBSD amd64](https://s3-ap-northeast-1.amazonaws.com/s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-freebsd-amd64.tar.gz)
-- [Linux amd64](https://s3-ap-northeast-1.amazonaws.com/s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-linux-amd64.tar.gz)
-- [Linux arm](https://s3-ap-northeast-1.amazonaws.com/s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-linux-arm.tar.gz)
-- [OS X amd64](https://s3-ap-northeast-1.amazonaws.com/s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-osx-amd64.tar.gz)
-- [Windows amd64](https://s3-ap-northeast-1.amazonaws.com/s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-windows-amd64.zip)
+- [FreeBSD amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-freebsd-amd64.tar.gz)
+- [Linux amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-linux-amd64.tar.gz)
+- [Linux arm](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-linux-arm.tar.gz)
+- [OS X amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-osx-amd64.tar.gz)
+- [Windows amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-release-5.1-unofficial-windows-amd64.zip)
