@@ -6,8 +6,10 @@
 
 - FreeBSDで動作するバイナリを提供しています。
 - Linux ARMで動作するバイナリを提供しています。
-- Gitlab連携をカスタマイズし、Gitlab以外のOpenID Connectに対応したIdPとのSSO連携が可能です。
-    - UserIDをintからstringに変更
+- Gitlab連携をした際、公式ではUserIDがint型になっていますが、非公式ではstring型に変更しているため、    
+OpenID Connectに対応したIdPとのSSO連携が容易に出来ます。
+    - Gitlab連携を使ってKeycloakと連携する場合はQiitaの次の記事を参考にしてください。
+        - [KeycloakでMattermost(Team Edition)にSSOログインする：Qiita @wadahiroさん](https://qiita.com/wadahiro/items/8b118c34aae904353865)
 
 ## 注意事項
 
