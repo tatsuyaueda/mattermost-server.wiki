@@ -17,7 +17,15 @@ OpenID Connectに対応したIdPとのSSO連携が容易に出来ます。
 
 ## バイナリ
 
-### v5.1
+### v5.1.1([公式 Changelog](https://docs.mattermost.com/administration/changelog.html#release-v5-1))
+
+- [FreeBSD amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.1-unofficial-freebsd-amd64.tar.gz)
+- [Linux amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.1-unofficial-linux-amd64.tar.gz)
+- [Linux arm](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.1-unofficial-linux-arm.tar.gz)
+- [OS X amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.1-unofficial-osx-amd64.tar.gz)
+- [Windows amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.1-unofficial-windows-amd64.zip)
+
+### v5.1([公式 Changelog](https://docs.mattermost.com/administration/changelog.html#release-v5-1))
 
 - [FreeBSD amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.0-unofficial-freebsd-amd64.tar.gz)
 - [Linux amd64](https://s3.tatsuya.info/Mattermost-unofficial/mattermost-team-v5.1.0-unofficial-linux-amd64.tar.gz)
